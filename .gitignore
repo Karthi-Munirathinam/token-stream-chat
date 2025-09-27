@@ -1,0 +1,11 @@
+#env
+.env
+
+#venv
+.venv
+
+#logs
+logs/
+
+#__pycache__
+__pycache__/
